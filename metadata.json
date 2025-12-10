@@ -1,0 +1,5 @@
+{
+  "name": "Resumify AI",
+  "description": "Transform plain text into a professionally formatted, print-ready PDF resume using advanced AI (Gemini, OpenAI, or Claude).",
+  "requestFramePermissions": []
+}
